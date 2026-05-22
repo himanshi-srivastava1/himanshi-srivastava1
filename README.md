@@ -16,12 +16,14 @@
 - **Secure Architecture:** Engineered JWT-based authentication, Cloudinary media storage, and a robust split-deployment setup (Frontend on Vercel | Backend on Render).
 - *[🔗 Live Site](https://we-code-delta.vercel.app) | [💻 Code Repository](https://github.com/himanshi-srivastava1/WeCode)*
 
+
+
 ### 💬 LinkUp | *React, Node.js, Express, MongoDB, Socket.io, JWT, Tailwind CSS, Cloudinary, Docker*
 - **Instant Messaging Engine:** Engineered a real-time messaging pipeline via Socket.io featuring low-latency communication, synchronized live typing indicators, read receipts, and active user tracking.
-- **Frictionless Auth Pipeline:** Implemented an email-free authentication system utilizing JWTs and Google OAuth for instant account registration, secure session persistence, and token-based password resets.
+- **Frictionless Auth Pipeline:** Implemented an email-free authentication system utilizing JWTs for instant account registration, secure session persistence, and token-based password resets.
 - **Rich Media Sharing:** Integrated a high-performance media engine backed by Cloudinary CDN, allowing seamless sharing of images, videos, documents, dynamic Tenor GIFs, and emoji pickers.
 - **Containerized Backend:** Architected a secure, robust server layer backed by MongoDB/Mongoose, bcrypt credential hashing, Express rate-limiters, and full Docker containerization for stable deployment.
-- *[🔗 Live Site](https://staging.linkup-client.onrender.com) | [💻 Code Repository](https://github.com/himanshi-srivastava1)*
+- *[🔗 Live Site](https://link-up-chat.onrender.com) | [💻 Code Repository](https://github.com/himanshi-srivastava1/link-up)*
 
 ---
 
@@ -42,6 +44,5 @@
 ### Languages & Dev Tools
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
