@@ -18,11 +18,11 @@
 
 
 
-### 💬 LinkUp | *React, Node.js, Express, MongoDB, Socket.io, JWT, Tailwind CSS, Cloudinary, Docker*
+### 💬 LinkUp | *React, Node.js, Express, MongoDB, Socket.io, JWT, Tailwind CSS, Cloudinary*
 - **Instant Messaging Engine:** Engineered a real-time messaging pipeline via Socket.io featuring low-latency communication, synchronized live typing indicators, read receipts, and active user tracking.
 - **Frictionless Auth Pipeline:** Implemented an email-free authentication system utilizing JWTs for instant account registration, secure session persistence, and token-based password resets.
 - **Rich Media Sharing:** Integrated a high-performance media engine backed by Cloudinary CDN, allowing seamless sharing of images, videos, documents, dynamic Tenor GIFs, and emoji pickers.
-- **Containerized Backend:** Architected a secure, robust server layer backed by MongoDB/Mongoose, bcrypt credential hashing, Express rate-limiters, and full Docker containerization for stable deployment.
+- **Containerized Backend:** Architected a secure, robust server layer backed by MongoDB/Mongoose, bcrypt credential hashing, Express rate-limiters.
 - *[🔗 Live Site](https://link-up-chat.onrender.com) | [💻 Code Repository](https://github.com/himanshi-srivastava1/link-up)*
 
 ---
