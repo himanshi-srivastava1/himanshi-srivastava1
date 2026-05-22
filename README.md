@@ -1,19 +1,9 @@
 # 👋 Hi, I'm Himanshi Srivastava
 
-🏫 **B.Tech at IIT (ISM) Dhanbad**
-💻 **Full-Stack Web Developer & Algorithmic Problem Solver**
-⚡ **Focus Areas:** Real-time collaborative ecosystems, instant messaging engines, and AI-driven architectures.
+🏫 **B.Tech at IIT (ISM) Dhanbad**                                                                                                   
+💻 **Full-Stack Web Developer & Algorithmic Problem Solver**                                                                                    
+⚡ **Focus Areas:** Real-time collaborative ecosystems, instant messaging engines, and AI-driven architectures.                                                
 
----
-
-## 📊 My Coding Journey & Stats
-
-Below you can track my latest development metrics and daily activity directly pulled from the GitHub API:
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=himansri04-2315&show_icons=true&theme=dark" alt="Himanshi's Stats Card" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himansri04-2315&layout=compact&theme=dark" alt="Himanshu's Top Languages" height="180px"/>
-</p>
 
 ---
 
