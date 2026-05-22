@@ -14,7 +14,7 @@
 - **In-Browser Sandbox:** Configured a secure client-side execution environment with the WebContainers API and Xterm.js to run complete Node.js, React, and Vue applications directly in the browser.
 - **AI Code Assistance:** Integrated the Google Gemini AI engine to provide context-aware workspace analysis and real-time inline code autocomplete suggestions.
 - **Secure Architecture:** Engineered JWT-based authentication, Cloudinary media storage, and a robust split-deployment setup (Frontend on Vercel | Backend on Render).
-- *[🔗 Live Site](https://we-code-delta.vercel.app) | [💻 Code Repository](https://github.com/himansri04-2315)*
+- *[🔗 Live Site](https://we-code-delta.vercel.app) | [💻 Code Repository](https://github.com/himanshi-srivastava1/WeCode)*
 
 ### 💬 LinkUp | *React, Node.js, Express, MongoDB, Socket.io, JWT, Tailwind CSS, Cloudinary, Docker*
 - **Instant Messaging Engine:** Engineered a real-time messaging pipeline via Socket.io featuring low-latency communication, synchronized live typing indicators, read receipts, and active user tracking.
